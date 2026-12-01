@@ -2,7 +2,7 @@
 
 Dashboard interativa em HTML (arquivo único) que analisa 100 vendas da Porsche, com filtros cruzados, indicadores de topo e gráficos.
 
-**Dashboard publicada:** https://SEU-USUARIO.github.io/dashboard-vendas-porsche/
+**Dashboard publicada:** [(https://milenakozima.github.io/dashboard-de-vendas-porsche/)]
 
 ![Print da dashboard](print-dashboard.png)
 
